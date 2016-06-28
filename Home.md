@@ -12,3 +12,6 @@ Welcome to the pmm-partners.github.io wiki!
 * 발사믹 - Balsamiq (https://balsamiq.com)
 
 참고 URL : http://slowalk.tistory.com/2140
+
+### 디자인 리소스
+* 머티리얼 디자인 아이콘 : https://github.com/google/material-design-icons
